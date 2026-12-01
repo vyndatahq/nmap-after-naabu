@@ -2,12 +2,8 @@
 
 
 echo "
-███████╗██╗  ██╗ █████╗ ██╗     ██╗    ██╗   ██╗██╗  ██╗ █████╗  ██████╗██╗  ██╗
-██╔════╝██║  ██║██╔══██╗██║     ██║    ██║   ██║██║  ██║██╔══██╗██╔════╝██║ ██╔╝
-███████╗███████║███████║██║     ██║    ██║   ██║███████║███████║██║     █████╔╝ 
-╚════██║██╔══██║██╔══██║██║     ██║    ╚██╗ ██╔╝██╔══██║██╔══██║██║     ██╔═██╗ 
-███████║██║  ██║██║  ██║███████╗███████╗╚████╔╝ ██║  ██║██║  ██║╚██████╗██║  ██╗
-╚══════╝╚═╝  ╚═╝╚═╝  ╚═╝╚══════╝╚══════╝ ╚═══╝  ╚═╝  ╚═╝╚═╝  ╚═╝ ╚═════╝╚═╝  ╚═╝
+   nmap-after-naabu
+   Vyndata (formerly ShallVhack)
    "
 
 echo "
@@ -15,9 +11,7 @@ echo "
                      https://www.twitter.com/sengarharshit1
 
 
-                       Website: www.shallvhack.com
-                Twitter: https://www.twitter.com/shallvhack
-             LinkedIn: https://www.linkedin.com/company/shallvhack
+                       Website: https://vyndata.net
 
 
 "

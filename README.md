@@ -1,11 +1,7 @@
 
 
-# ShallVhack
-Website: www.shallvhack.com
-
-Twitter: https://www.twitter.com/shallvhack
-
-LinkedIn: https:// www.linkedin.com/company/shallvhack
+# Vyndata
+Formerly ShallVhack. Website: https://vyndata.net
 
 
 # Naabu to Nmap
@@ -28,7 +24,7 @@ Requirement :
 
 ## Usage:
 
-git clone https://github.com/shallvhack/nmap-after-naabu.git
+git clone https://github.com/vyndatahq/nmap-after-naabu.git
 
 cd nmap-after-naabu
 
